@@ -1,6 +1,6 @@
 # Claude Code Orchestrate Skills
 
-Claude Code용 **멀티 에이전트 오케스트레이션 슬래시 커맨드** 모음입니다. 기획·개발·QA를 서브 에이전트로 분리해 순차/병렬로 진행하고, 각 단계 산출물을 `orchestrate_md/` 폴더에 자동 저장합니다.
+Claude Code용 **멀티 에이전트 오케스트레이션 skills 커맨드** 모음입니다. 기획·개발·QA를 서브 에이전트로 분리해 순차/병렬로 진행하고, 각 단계 산출물을 `orchestrate_md/` 폴더에 자동 저장합니다.
 
 ## 포함된 커맨드
 
